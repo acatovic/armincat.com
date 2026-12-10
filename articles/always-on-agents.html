@@ -27,8 +27,8 @@
                         Few days prior I got pinged on Slack by my Reef "sentinel" agent (in "real world", sentinel reef species like coral and sea turtles are early warning indicators of reef health).
                         My sentinel created the Google Slides for me, in preparation for this particular presentation. I reviewed the
                         slides, deleting three of them and changed the wording slightly on two of them, and
-                        the presentation was good to go. The final slides aligned perfectly with how I like to run my presentations - a core
-                        story arc, with slides serving as minimalist narrative aids, composed in simplified technical language.
+                        the presentation was good to go. The final slides were on-brand and aligned perfectly with how I like to run my presentations - a core
+                        story arc, with slides serving as a minimalist narrative aid, composed in simplified technical language (no marketing speak).
                     </p>
                     <p>
                         Some time later someone posted in Slack about a potential data issue. My sentinel brought the issue
@@ -38,8 +38,8 @@
                     <p>
                         This the era of always-on proactive agents - I call them sentinel agents - and it's here and now.
                         Neither of the above examples are pre-scripted, and nowhere did I explicitly mention what or how should be done.
-                        I simply gave my sentinel agent the mendate to act, if it's confident enough based on all the evidence presented.
-                        The idea for sentinel fermented in the spring of this year, quite some time before OpenAI Dot, Grok Bot, Muse or Duet came out.
+                        I simply gave my sentinel agent the mendate to act - assuming it's confident enough based on all the evidence presented.
+                        The idea for sentinel fermented in the spring this year, quite some time before OpenAI Dot, Grok Bot, Muse or Duet came out.
                         And it all started with <a href="https://en.wikipedia.org/wiki/Herbert_A._Simon">Herbert A. Simon</a>.
                     </p>
                     <h3>The birth of sentinel agents.</h3>
@@ -61,10 +61,21 @@
                     </p>
                     <h3>The core components of a sentinel agent</h3>
                     <p>
-                        So how do we build one?
-                        You need three core components, and some optional extras depending on how ambitious you want to be.
-                        But as a core you need: (1) a heartbeat, (2) inbox/queue, (3) tools/integrations.
+                        A sentinel is Reef's proactive agent.
+                        It wakes for a reason, checks what changed, and decides whether to investigate, delegate, or tell someone.
+                        It's designed to do useful background work quietly and send a message only when there's a concrete reason the reader needs it.
+                        So how do you build one?
+                        You need three core components: (1) a heartbeat, (2) inbox/queue, (3) tools/integrations.
                         Let's look at them in more detail.
+                    </p>
+                    <p>
+                        <strong>Heartbeats. </strong>Sentinels get an hourly heartbeat or a wake-up call - think of it like an hourly cron job that runs <code>wake(notes, inbox)</code>.
+                        When the sentinel wakes up, it checks its notes from the previous awake state, as well as its inbox.
+                        Think of the inbox as a queue that other apps like Slack, can publish to.
+                        On every heartbeat, sentinel considers the notes and its queue to make a series of decisions on what to do.
+                    </p>
+                    <p>
+                        <strong>Inbox. </strong>
                     </p>
                 </div>
             </article>
