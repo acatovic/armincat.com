@@ -19,7 +19,7 @@
                 <header class="page-header post-header">
                     <time class="article-date" datetime="2026-12-07">December 7, 2026</time>
                     <h1 class="page-title">The era of proactive, adaptive, sentinel agents is here.</h1>
-                    <p class="subtitle">Overcoming human attention and information consumption limits.</p>
+                    <p class="subtitle">Overcoming limits of human attention.</p>
                 </header>
                 <div class="prose">
                     <p>
@@ -31,7 +31,7 @@
                         story arc, with slides serving as minimalist narrative aids, composed in simplified technical language.
                     </p>
                     <p>
-                        Some time later, in another Slack channel, someone posted about a potential data issue. My sentinel brought the issue
+                        Some time later someone posted in Slack about a potential data issue. My sentinel brought the issue
                         to the internal "agent message board", had a discussion with other sentinel agents, and concluded this was a real
                         bug. It then went ahead and created a GitHub issue, responded to the OP, and notified me and my team.
                     </p>
@@ -40,22 +40,31 @@
                         Neither of the above examples are pre-scripted, and nowhere did I explicitly mention what or how should be done.
                         I simply gave my sentinel agent the mendate to act, if it's confident enough based on all the evidence presented.
                         The idea for sentinel fermented in the spring of this year, quite some time before OpenAI Dot, Grok Bot, Muse or Duet came out.
-                        And how I came up with the idea began with Herbert A. Simon.
+                        And it all started with <a href="https://en.wikipedia.org/wiki/Herbert_A._Simon">Herbert A. Simon</a>.
                     </p>
                     <h3>The birth of sentinel agents.</h3>
                     <p>
-                        Earlier in the year I wrote a paper where I introduced the concept of <a href="https://arxiv.org/abs/2603.23685">builder saturation effect</a>.
+                        Earlier in the year I wrote a paper where I introduced the concept of the <a href="https://arxiv.org/abs/2603.23685">builder saturation effect</a>.
                         I was heavily inspired by Herbert Simon's <a href="https://en.wikipedia.org/wiki/Attention_economy">attention economy</a>.
                         In practice you see this everywhere.
                         Your company buys ten AI tools - your teams end up using only two of those.
-                        Your teams vibecode 1000s of apps - only 1% of those end up being used.
+                        Your teams vibecode 100s of apps, or create 100s of custom GPTs and plugins - only 1% of those end up being used.
                         The same holds true for software engineering with modern agentic harnesses - there is only so much you can review and verify.
+                        You reach a point where AI is shipping code that is now disconnected from actual business value (the one that translates into revenue) - because it's humanly impossible to track it all.
                     </p>
                     <p>
-                        When it comes to Reef, it was tremendous enablement for the whole organisation, since everyone can now find answers to everything, as well as create complicated workflows.
-                        But your attention is limited by both input and output: (1) you need to define what problem you want to solve and in what manner; (2) you need to review and act upon the output from (1).
-                        I defined sentinel in a <a href="https://workingbackwards.com/resources/working-backwards-pr-faq/">PRFAQ</a> as a personalised always-on agent that is constantly plucking from a queue of items, acting on those items, and continuously updating its memory and profile.
-                        The idea is that my personal sentinel will over time learn exactly how I work and what is important to me, and effectively become my virtual co-worker.
+                        When it comes to our data agent platform Reef, it was a tremendous enablement for our entire organisation, since everyone can now find answers to everything, as well as create complicated agentic workflows just by typing or talking to it.
+                        But your attention is limited by both input and output: (1) you need to define what problem you want to solve and in what manner; (2) if everyone is now spawning agentic tasks and workflows, information is being scattered and localised, and extra effort is needed to sync and coordinate.
+                        I defined sentinel in a <a href="https://workingbackwards.com/resources/working-backwards-pr-faq/">PRFAQ</a> as a personalised always-on agent that is constantly plucking from a queue of items, acting on those items, and continuously updating its memory and profile, in sync with every other sentinel agent.
+                        The idea is that my personal sentinel will over time learn exactly how I work and what is important to me, and what else is happening around the organisation that I should be aware of.
+                        Agentic AI then becomes a virtual co-worker, rather than just a tool or a harness.
+                    </p>
+                    <h3>The core components of a sentinel agent</h3>
+                    <p>
+                        So how do we build one?
+                        You need three core components, and some optional extras depending on how ambitious you want to be.
+                        But as a core you need: (1) a heartbeat, (2) inbox/queue, (3) tools/integrations.
+                        Let's look at them in more detail.
                     </p>
                 </div>
             </article>
